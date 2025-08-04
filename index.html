@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shirt Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="form-container">
+    <img src="RUPP_Shirt.jpg" alt="Shirt Image" class="shirt-image" />
+    <h2>Shirt Registration</h2>
+     <form action="https://script.google.com/macros/s/AKfycbz_P9_Olgr_67q4TRUVMXRUXWt5dvcD3Sf6wEB4IfQbRoi1aK0p-wIFxlYs34aeJPTm/exec" method="POST">
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="name" required />
+
+  <label for="class">Class:</label>
+  <input type="text" id="class" name="class" required />  
+
+  <label for="contact">Contact:</label>
+  <input type="text" id="contact" name="contact" placeholder="ex. 012 345 6789" required />
+
+  <label for="size">Shirt Size:</label>
+  <select id="size" name="size" required>
+    <option value="">Select Size</option>
+    <option value="S">S</option>  
+    <option value="M">M</option>
+    <option value="L">L</option>
+    <option value="XL">XL</option>
+    <option value="XXL">XXL</option>
+  </select>
+
+  <button type="submit">Submit</button>
+</form>
+
+  </div>
+
+  <script>
+  const form = document.querySelector("form");
+
+  form.addEventListener("submit", function (e) {
+    const contactInput = document.getElementById("contact");
+    let contactValue = contactInput.value;
+
+    // If not already starting with a ', add it
+    if (!contactValue.startsWith("'")) {
+      contactInput.value = "'" + contactValue;
+    }
+  });
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Noto Sans', sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #e1bee7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.form-container {
+  background-color: #fff;
+  padding: 25px 20px;
+  border-radius: 16px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.shirt-image {
+  max-width: 100%;
+  max-width: 150px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  object-fit: contain;
+}
+
+h2 {
+  font-size: 22px;
+  color: #6a1b9a;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #444;
+}
+
+input[type="text"],
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus,
+select:focus {
+  border-color: #8e24aa;
+  outline: none;
+  box-shadow: 0 0 5px rgba(142, 36, 170, 0.4);
+}
+
+/* ✅ Hover effect added here for input and select */
+input:hover,
+select:hover {
+  border-color: #8e24aa;
+  background-color: #fafafa;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #8e24aa;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #6a1b9a;
+  transform: translateY(-1px);
+}
+
+/* Ultra small phones (320px and below) */
+@media (max-width: 360px) {
+  .shirt-image {
+    max-width: 120px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 10px;
+  }
+}
+
+/* Tablets & medium screens */
+@media (min-width: 481px) and (max-width: 768px) {
+  .form-container {
+    max-width: 420px;
+    padding: 30px;
+  }
+
+  .shirt-image {
+    max-width: 180px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+}
+
+/* Large screens */
+@media (min-width: 1200px) {
+  .form-container {
+    max-width: 500px;
+  }
+
+  .shirt-image {
+    max-width: 320px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+}
